@@ -1,5 +1,5 @@
 context:
-  version: "1.0.2"
+  version: "1.0.3"
 
 package:
   name: woff2
@@ -7,13 +7,13 @@ package:
 
 source:
   url: https://github.com/google/woff2/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: add272bb09e6384a4833ffca4896350fdb16e0ca22df68c0384773c67a175594
+  sha256: d57762026a77a83f85f6fac7b73fbf431e3258305cdfd8497447bad5b36f36c3
   patches:
     - patches/001-include-cstdint.patch
     - patches/002-install-binaries.patch
 
 build:
-  number: 4
+  number: 0
   skip: win
   script:
     - cmake ${CMAKE_ARGS} -S . -B build -GNinja
